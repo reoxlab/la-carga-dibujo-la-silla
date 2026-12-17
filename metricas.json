@@ -1,0 +1,11 @@
+{
+  "vol_inicial_dm3": 140.94,
+  "vol_final_dm3": 67.45,
+  "retirado_pct": 52.1,
+  "iteraciones": 60,
+  "elementos": 3600,
+  "desplazamiento_max_mm": 0.007,
+  "cumplimiento_inicial": 0.12354882282567112,
+  "cumplimiento_final": 0.058939613610413714,
+  "tema": "ambiente"
+}
